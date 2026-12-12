@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-This project focuses on analyzing sales data to uncover business insights into revenue performance, customer purchasing patterns, product performance, promotional effectiveness, regional revenue contribution, and payment method performance.
+This project focuses on analyzing sales data to uncover business insights into revenue performance of different products over a three-year period (2023–2025), using total revenue and net revenue (calculated as total revenue minus returned revenue) as the primary Key Performance Indicators (KPI's), while examining supporting metrics such as sales volume, discounts and returns, alongside other analytical dimensions, including salespersons, customer types, regions, promotions and payment methods."
 
 Using SQL for data exploration and business analysis, the project examines sales transactions across different business dimensions, with particular attention to revenue generation and the financial impact of product returns.
 
