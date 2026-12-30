@@ -30,7 +30,7 @@ Which region recorded the highest annual revenue contribution for each year, and
 
 Across the regions, the North region recorded the highest percentage contribution to company revenue in 2025, reflecting its stronger revenue performance relative to other regions in the same year. Meanwhile, the South and West regions recorded the highest contributions in 2024 and 2023, respectively.
 
-Notably, the North region also recorded the highest average annual percentage contribution to company revenue across the three-year period (2023–2025), at **22.10%**.
+Notably, the North region also recorded the highest average annual percentage contribution to company revenue over the three-year period (2023–2025), at **22.10%**.
 
 ---
 
